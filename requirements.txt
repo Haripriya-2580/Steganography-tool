@@ -1,0 +1,4 @@
+Pillow>=9.0
+cryptography>=3.4
+# tkinter is part of the standard library; tkinterdnd2 is optional for drag-and-drop
+# tkinterdnd2
